@@ -1,0 +1,87 @@
+{
+  "menu": {
+    "kaffee": [
+      {
+        "name": "Espresso",
+        "description": "Klassischer italienischer Espresso",
+        "price": "2.50€"
+      },
+      {
+        "name": "Cappuccino",
+        "description": "Espresso mit aufgeschäumter Milch",
+        "price": "3.50€"
+      },
+      {
+        "name": "Latte Macchiato",
+        "description": "Milchkaffee mit Espresso",
+        "price": "3.80€"
+      },
+      {
+        "name": "Flat White",
+        "description": "Samtige Milch mit doppeltem Espresso",
+        "price": "4.00€"
+      },
+      {
+        "name": "Filterkaffee",
+        "description": "Handgebrühter Filterkaffee",
+        "price": "3.00€"
+      }
+    ],
+    "frühstück": [
+      {
+        "name": "Mila's Frühstück",
+        "description": "Frisches Brot, Aufschnitt, Käse, Marmelade, Ei",
+        "price": "8.90€"
+      },
+      {
+        "name": "Veganes Frühstück",
+        "description": "Hummus, Avocado, Gemüse, Brot, Marmelade",
+        "price": "8.50€"
+      },
+      {
+        "name": "Süßes Frühstück",
+        "description": "Croissant, Marmelade, Honig, Obst",
+        "price": "7.50€"
+      },
+      {
+        "name": "Rührei mit Lachs",
+        "description": "Cremiges Rührei mit geräuchertem Lachs",
+        "price": "9.50€"
+      }
+    ],
+    "kuchen": [
+      {
+        "name": "Hausgemachter Kuchen",
+        "description": "Täglich wechselnde Sorten",
+        "price": "4.50€"
+      },
+      {
+        "name": "Apfelstrudel",
+        "description": "Mit Vanillesauce",
+        "price": "5.00€"
+      },
+      {
+        "name": "Brownies",
+        "description": "Schokoladig und saftig",
+        "price": "4.00€"
+      }
+    ],
+    "getränke": [
+      {
+        "name": "Frisch gepresster Orangensaft",
+        "description": "100% frisch gepresst",
+        "price": "4.50€"
+      },
+      {
+        "name": "Bio-Tee",
+        "description": "Verschiedene Sorten",
+        "price": "3.00€"
+      },
+      {
+        "name": "Heiße Schokolade",
+        "description": "Mit Sahne",
+        "price": "4.00€"
+      }
+    ]
+  }
+}
